@@ -1,0 +1,35 @@
+# Python virtual environment — never push this
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Large FITS data files — too big for GitHub (store separately or use LFS)
+data/suit_sub/*.fits
+data/suit_sub/*.fit
+data/suit_sub/*.fts
+data/velc_sub/*.fits
+data/velc_sub/*.fit
+data/velc_sub/*.fts
+
+# Streamlit cache
+.streamlit/secrets.toml
+__pycache__/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
