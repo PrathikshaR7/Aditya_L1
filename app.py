@@ -34,42 +34,36 @@ st.markdown("""
 
 html, body, [class*="css"] {
     font-family: 'Inter', sans-serif;
-    color: #1a1a2e;
+    color: #e0e0f0;
 }
 
-/* Force light background everywhere */
+/* Dark background everywhere */
 .stApp {
-    background: #f5f6fa !important;
+    background: #0a0a14 !important;
 }
-
-/* Hide default header */
-header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #e0e4ef; }
-
-/* Main content area */
-[data-testid="stAppViewContainer"] { background: #f5f6fa; }
-[data-testid="block-container"] { background: #f5f6fa; }
+header[data-testid="stHeader"] { background: #0d0d1a; border-bottom: 1px solid #1e1e3a; }
+[data-testid="stAppViewContainer"] { background: #0a0a14; }
+[data-testid="block-container"] { background: #0a0a14; }
 
 /* Sidebar */
 [data-testid="stSidebar"] {
-    background: #ffffff !important;
-    border-right: 1px solid #e0e4ef;
+    background: #0d0d1f !important;
+    border-right: 1px solid #1e1e3a;
 }
-[data-testid="stSidebar"] * { color: #2a2a4a !important; }
-[data-testid="stSidebar"] .stSelectbox label,
-[data-testid="stSidebar"] .stRadio label { color: #2a2a4a !important; }
+[data-testid="stSidebar"] * { color: #c0c0e0 !important; }
 
 /* Tabs */
 .stTabs [data-baseweb="tab-list"] {
     gap: 4px;
-    background: #ffffff;
+    background: #111125;
     border-radius: 12px;
     padding: 6px;
-    border: 1px solid #d0d4e8;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: 1px solid #2a2a4a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
 }
 .stTabs [data-baseweb="tab"] {
     background: transparent;
-    color: #6666aa !important;
+    color: #7788bb !important;
     font-family: 'Space Mono', monospace;
     font-size: 0.82rem;
     border-radius: 8px;
@@ -78,37 +72,37 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
     transition: all 0.25s ease;
 }
 .stTabs [aria-selected="true"] {
-    background: linear-gradient(135deg, #e8f0ff, #fff4e8) !important;
-    color: #e06010 !important;
-    border: 1px solid #e08030 !important;
-    box-shadow: 0 2px 8px rgba(224,128,48,0.2);
+    background: linear-gradient(135deg, #1a1a3a, #2a1800) !important;
+    color: #ff8c30 !important;
+    border: 1px solid #ff7010 !important;
+    box-shadow: 0 2px 8px rgba(255,112,16,0.25);
 }
 
 /* Metric cards */
 [data-testid="stMetric"] {
-    background: #ffffff;
-    border: 1px solid #d8ddf0;
+    background: #111125;
+    border: 1px solid #2a2a4a;
     border-radius: 12px;
     padding: 16px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.4);
 }
-[data-testid="stMetricValue"] { color: #d06010 !important; font-family: 'Space Mono', monospace; }
-[data-testid="stMetricLabel"] { color: #5566aa !important; font-size: 0.75rem; }
+[data-testid="stMetricValue"] { color: #ff8c30 !important; font-family: 'Space Mono', monospace; }
+[data-testid="stMetricLabel"] { color: #7788bb !important; font-size: 0.75rem; }
 
 /* Cards */
 .solar-card {
-    background: #ffffff;
-    border: 1px solid #d8ddf0;
+    background: #111125;
+    border: 1px solid #2a2a4a;
     border-radius: 16px;
     padding: 20px 24px;
     margin: 8px 0;
-    box-shadow: 0 2px 16px rgba(0,0,60,0.07);
+    box-shadow: 0 2px 16px rgba(0,0,0,0.4);
 }
 
 /* Hero banner */
 .hero-banner {
-    background: linear-gradient(135deg, #fff8f0, #f0f4ff, #fff8f0);
-    border: 1px solid #e0c090;
+    background: linear-gradient(135deg, #150f00, #0a0a20, #150f00);
+    border: 1px solid #3a2800;
     border-radius: 20px;
     padding: 28px 36px;
     margin-bottom: 20px;
@@ -118,25 +112,25 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
 .hero-banner::before {
     content: '';
     position: absolute; top: 0; left: 0; right: 0; bottom: 0;
-    background: radial-gradient(circle at 70% 50%, rgba(255,160,60,0.10) 0%, transparent 60%);
+    background: radial-gradient(circle at 70% 50%, rgba(255,140,30,0.12) 0%, transparent 60%);
     pointer-events: none;
 }
 .hero-title {
     font-family: 'Space Mono', monospace;
     font-size: 2rem; font-weight: 700;
-    background: linear-gradient(90deg, #c05000, #e07010, #c08000);
+    background: linear-gradient(90deg, #ff6010, #ff9030, #ffbb00);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     letter-spacing: 0.04em; margin: 0;
 }
 .hero-sub {
-    color: #4466aa; font-size: 0.95rem; margin-top: 6px; letter-spacing: 0.1em;
+    color: #7799cc; font-size: 0.95rem; margin-top: 6px; letter-spacing: 0.1em;
 }
 
 /* Buttons */
 .stButton > button {
-    background: linear-gradient(135deg, #fff4e8, #e8f0ff);
-    color: #c05000;
-    border: 1px solid #e08030;
+    background: linear-gradient(135deg, #1a1000, #001020);
+    color: #ff9030;
+    border: 1px solid #ff7010;
     border-radius: 10px;
     font-family: 'Space Mono', monospace;
     font-size: 0.82rem;
@@ -145,8 +139,8 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
     width: 100%;
 }
 .stButton > button:hover {
-    background: linear-gradient(135deg, #ffe8d0, #d8e8ff);
-    box-shadow: 0 4px 16px rgba(200,100,0,0.2);
+    background: linear-gradient(135deg, #2a1800, #001830);
+    box-shadow: 0 4px 16px rgba(255,112,16,0.3);
     transform: translateY(-1px);
 }
 
@@ -155,23 +149,23 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
 
 /* Expanders */
 .streamlit-expanderHeader {
-    background: #f0f2fa !important;
-    border: 1px solid #d0d4e8 !important;
+    background: #111125 !important;
+    border: 1px solid #2a2a4a !important;
     border-radius: 10px !important;
-    color: #5544aa !important;
+    color: #9988cc !important;
     font-family: 'Space Mono', monospace !important;
 }
 
 /* Plotly charts */
-.js-plotly-plot { border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+.js-plotly-plot { border-radius: 12px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.5); }
 
 /* Section headers */
 .section-header {
     font-family: 'Space Mono', monospace;
-    color: #c05000;
+    color: #ff8c30;
     font-size: 1.1rem;
     letter-spacing: 0.08em;
-    border-bottom: 2px solid #e8c090;
+    border-bottom: 2px solid #3a2000;
     padding-bottom: 8px;
     margin-bottom: 16px;
 }
@@ -184,27 +178,27 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
 
 /* File uploader */
 [data-testid="stFileUploader"] {
-    background: #fafbff;
-    border: 2px dashed #b0b8d8;
+    background: #0d0d1f;
+    border: 2px dashed #2a2a5a;
     border-radius: 14px;
     padding: 12px;
 }
 
 /* Selectboxes */
-[data-baseweb="select"] { background: #ffffff !important; }
+[data-baseweb="select"] { background: #111125 !important; color: #c0c0e0 !important; }
 
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
-::-webkit-scrollbar-track { background: #f0f0f8; }
-::-webkit-scrollbar-thumb { background: #c0c4d8; border-radius: 3px; }
-::-webkit-scrollbar-thumb:hover { background: #e08030; }
+::-webkit-scrollbar-track { background: #0a0a14; }
+::-webkit-scrollbar-thumb { background: #2a2a4a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #ff7010; }
 
 /* Tag badges */
 .badge {
     display: inline-block;
-    background: rgba(200,100,0,0.10);
-    border: 1px solid rgba(200,100,0,0.35);
-    color: #c05000;
+    background: rgba(255,140,30,0.12);
+    border: 1px solid rgba(255,140,30,0.35);
+    color: #ff9030;
     border-radius: 20px;
     padding: 2px 10px;
     font-size: 0.75rem;
@@ -212,9 +206,9 @@ header[data-testid="stHeader"] { background: #ffffff; border-bottom: 1px solid #
     margin: 2px;
 }
 
-/* General text override for light mode */
-p, span, div, label { color: #1a1a2e; }
-h1, h2, h3 { color: #1a1a2e; }
+/* General text override for dark mode */
+p, span, div, label { color: #c0c0e0; }
+h1, h2, h3 { color: #e0e0f0; }
 </style>
 """, unsafe_allow_html=True)
 
@@ -415,10 +409,7 @@ with st.sidebar:
     st.markdown('<div style="color:#4466aa; font-size:0.76rem; margin-top:8px; margin-bottom:4px;">Or upload your own:</div>', unsafe_allow_html=True)
     uploaded = st.file_uploader("Upload FITS file", type=['fits','fit','fts'], label_visibility="collapsed")
 
-    st.markdown('<hr style="border-color:#d0d4e8;">', unsafe_allow_html=True)
-    st.markdown('<div style="font-family:Space Mono,monospace; color:#5566aa; font-size:0.8rem; letter-spacing:0.1em; margin-bottom:8px;">DISPLAY OPTIONS</div>', unsafe_allow_html=True)
-    display_size = st.select_slider("Resolution", options=[256, 384, 512, 768], value=512)
-    colormap = st.selectbox("Colormap", ['inferno','magma','viridis','plasma','hot','gray','Spectral_r'], index=0)
+    
 
     st.markdown('<hr style="border-color:#d0d4e8;">', unsafe_allow_html=True)
     st.markdown("""
@@ -427,6 +418,12 @@ with st.sidebar:
         Built with Streamlit + Astropy
     </div>
     """, unsafe_allow_html=True)
+
+# ═══════════════════════════════════════════════════════
+# CONSTANTS (display_size and colormap fixed — removed from sidebar)
+# ═══════════════════════════════════════════════════════
+display_size = 512
+colormap = 'inferno'
 
 # ═══════════════════════════════════════════════════════
 # HERO BANNER
@@ -506,8 +503,8 @@ with tab_overview:
     with c1:
         st.markdown("""
         <div class="solar-card">
-            <div style="font-family:Space Mono,monospace; color:#c05000; font-size:0.9rem; margin-bottom:8px;">SUIT Instrument</div>
-            <div style="color:#334466; font-size:0.85rem; line-height:1.7;">
+            <div style="font-family:Space Mono,monospace; color:#ff8c30; font-size:0.9rem; margin-bottom:8px;">SUIT Instrument</div>
+            <div style="color:#b0b8d8; font-size:0.85rem; line-height:1.7;">
                 <b>Solar Ultraviolet Imaging Telescope</b><br>
                 • NUV/UV imaging (200–400 nm)<br>
                 • Full disk & ROI modes<br>
@@ -521,8 +518,8 @@ with tab_overview:
     with c2:
         st.markdown("""
         <div class="solar-card">
-            <div style="font-family:Space Mono,monospace; color:#0055aa; font-size:0.9rem; margin-bottom:8px;">VELC Instrument</div>
-            <div style="color:#334466; font-size:0.85rem; line-height:1.7;">
+            <div style="font-family:Space Mono,monospace; color:#44aaff; font-size:0.9rem; margin-bottom:8px;">VELC Instrument</div>
+            <div style="color:#b0b8d8; font-size:0.85rem; line-height:1.7;">
                 <b>Visible Emission Line Coronagraph</b><br>
                 • White-light corona imaging<br>
                 • 2160×1280 px resolution<br>
@@ -536,8 +533,8 @@ with tab_overview:
     with c3:
         st.markdown("""
         <div class="solar-card">
-            <div style="font-family:Space Mono,monospace; color:#6633aa; font-size:0.9rem; margin-bottom:8px;">Observation Window</div>
-            <div style="color:#334466; font-size:0.85rem; line-height:1.7;">
+            <div style="font-family:Space Mono,monospace; color:#bb88ff; font-size:0.9rem; margin-bottom:8px;">Observation Window</div>
+            <div style="color:#b0b8d8; font-size:0.85rem; line-height:1.7;">
                 <b>May 17–22, 2024</b><br>
                 • SUIT: 153 FITS files<br>
                 • VELC: 121 FITS files<br>
@@ -548,40 +545,6 @@ with tab_overview:
             </div>
         </div>
         """, unsafe_allow_html=True)
-
-    st.markdown('<div class="section-header" style="margin-top:24px;">▶ Pipeline Architecture</div>', unsafe_allow_html=True)
-
-    # Pipeline flow diagram using Plotly
-    steps = [
-        "FITS\nDiscovery", "Header\nParsing", "FD/ROI\nClassify",
-        "Limb\nCorrection", "AR\nDetection", "Sunspot\nSegment",
-        "Optical\nFlow", "CME\nTracking", "Statistics\n& Export"
-    ]
-    colors = ['#e06010','#cc4400','#aa2200','#7722cc','#4455dd','#0088cc','#00aaaa','#228855','#558800']
-    x_pos = list(range(len(steps)))
-
-    fig_pipe = go.Figure()
-    for i, (step, col) in enumerate(zip(steps, colors)):
-        fig_pipe.add_trace(go.Scatter(
-            x=[i], y=[0], mode='markers+text',
-            marker=dict(size=60, color=col, opacity=0.9,
-                        line=dict(color='white', width=2)),
-            text=[step], textposition='top center',
-            textfont=dict(size=10, color='#1a1a2e', family='Space Mono'),
-            showlegend=False, hoverinfo='text',
-            hovertext=f"Step {i+1}: {step.replace(chr(10),' ')}"
-        ))
-        if i < len(steps)-1:
-            fig_pipe.add_annotation(x=i+0.5, y=0, text="→",
-                                    font=dict(size=20, color='#8899aa'),
-                                    showarrow=False)
-    fig_pipe.update_layout(
-        height=160, paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor='rgba(0,0,0,0)',
-        xaxis=dict(visible=False, range=[-0.5, len(steps)-0.5]),
-        yaxis=dict(visible=False, range=[-0.5, 1.0]),
-        margin=dict(l=20, r=20, t=40, b=60),
-    )
-    st.plotly_chart(fig_pipe, width='stretch')
 
     if not uploaded:
         st.info("  Upload a FITS file in the sidebar to begin interactive analysis.")
@@ -596,63 +559,89 @@ with tab_image:
     if data is None:
         st.warning("No FITS file loaded. Select a file in the sidebar.")
     else:
-        col_ctrl, col_img = st.columns([1, 3])
-        with col_ctrl:
-            st.markdown("**Display Settings**")
-            show_disk = st.checkbox("Overlay disk circle", value=True)
+        # ── Checkboxes row ──
+        chk1, chk2 = st.columns(2)
+        with chk1:
+            show_disk = st.checkbox("Overlay disk circle", value=False)
+        with chk2:
             show_grid = st.checkbox("Show solar grid", value=True)
-            norm_type = st.radio("Stretch", ["Linear", "Log", "Sqrt"])
-            apply_ld  = st.checkbox("Apply limb darkening correction", value=False)
 
-        with col_img:
-            proc_data = data.copy()
-            if apply_ld:
-                cx_f, cy_f, r_f = detect_solar_disk_cv(proc_data, proc_data.shape[0])
-                proc_data = correct_limb_darkening(proc_data, cx_f, cy_f, r_f)
+        # ── Stretch buttons horizontal row above image ──
+        st.markdown("**Stretch**")
+        s_col1, s_col2, s_col3 = st.columns(3)
+        with s_col1:
+            lin_btn = st.button("Linear", key="stretch_lin")
+        with s_col2:
+            log_btn = st.button("Log", key="stretch_log")
+        with s_col3:
+            sqrt_btn = st.button("Sqrt", key="stretch_sqrt")
 
-            img_norm = normalize_img(proc_data, 1, 99)
-            if norm_type == "Log":
-                img_norm = np.log1p(img_norm * 100) / np.log1p(100)
-            elif norm_type == "Sqrt":
-                img_norm = np.sqrt(img_norm)
+        if "norm_type" not in st.session_state:
+            st.session_state["norm_type"] = "Linear"
+        if lin_btn:
+            st.session_state["norm_type"] = "Linear"
+        if log_btn:
+            st.session_state["norm_type"] = "Log"
+        if sqrt_btn:
+            st.session_state["norm_type"] = "Sqrt"
+        norm_type = st.session_state["norm_type"]
 
-            img_disp = resize_img(img_norm, display_size)
-            cx_d, cy_d, r_d = detect_solar_disk_cv(data, display_size)
-            ps = get_plate_scale(header)
+        # ── Image processing ──
+        proc_data = data.copy()
+        apply_ld = st.session_state.get("ld_chk", False)
+        if apply_ld:
+            cx_f, cy_f, r_f = detect_solar_disk_cv(proc_data, proc_data.shape[0])
+            proc_data = correct_limb_darkening(proc_data, cx_f, cy_f, r_f)
 
-            fig_img = go.Figure()
-            fig_img.add_trace(go.Heatmap(
-                z=img_disp, colorscale=colormap, showscale=True,
-                colorbar=dict(title='Norm. Intensity', tickfont=dict(color='#333', family='Space Mono'), len=0.8),
-                hovertemplate='x: %{x}<br>y: %{y}<br>I: %{z:.4f}<extra></extra>',
+        img_norm = normalize_img(proc_data, 1, 99)
+        if norm_type == "Log":
+            img_norm = np.log1p(img_norm * 100) / np.log1p(100)
+        elif norm_type == "Sqrt":
+            img_norm = np.sqrt(img_norm)
+
+        img_disp = resize_img(img_norm, display_size)
+        cx_d, cy_d, r_d = detect_solar_disk_cv(data, display_size)
+        ps = get_plate_scale(header)
+
+        fig_img = go.Figure()
+        fig_img.add_trace(go.Heatmap(
+            z=img_disp, colorscale=colormap, showscale=True,
+            colorbar=dict(title='Norm. Intensity', tickfont=dict(color='#c0c0e0', family='Space Mono'), len=0.8),
+            hovertemplate='x: %{x}<br>y: %{y}<br>I: %{z:.4f}<extra></extra>',
+        ))
+        if show_disk:
+            theta = np.linspace(0, 2*np.pi, 200)
+            fig_img.add_trace(go.Scatter(
+                x=cx_d + r_d*np.cos(theta), y=cy_d + r_d*np.sin(theta),
+                mode='lines', line=dict(color='#00aaff', width=1.5, dash='dot'),
+                name='Solar Limb', showlegend=True,
             ))
-            if show_disk:
-                theta = np.linspace(0, 2*np.pi, 200)
-                fig_img.add_trace(go.Scatter(
-                    x=cx_d + r_d*np.cos(theta), y=cy_d + r_d*np.sin(theta),
-                    mode='lines', line=dict(color='#0088cc', width=1.5, dash='dot'),
-                    name='Solar Limb', showlegend=True,
-                ))
-                fig_img.add_trace(go.Scatter(x=[cx_d], y=[cy_d], mode='markers',
-                    marker=dict(symbol='cross', size=14, color='#0088cc', line=dict(width=2, color='#0088cc')),
-                    name='Disk Center', showlegend=True))
-            if show_grid:
-                for frac in [0.25, 0.5, 0.75]:
-                    for f2 in [frac, 1-frac]:
-                        fig_img.add_shape(type='line', x0=f2*display_size, x1=f2*display_size,
-                                          y0=0, y1=display_size, line=dict(color='rgba(0,0,0,0.10)', width=0.5))
-                        fig_img.add_shape(type='line', x0=0, x1=display_size,
-                                          y0=f2*display_size, y1=f2*display_size, line=dict(color='rgba(0,0,0,0.10)', width=0.5))
+            fig_img.add_trace(go.Scatter(x=[cx_d], y=[cy_d], mode='markers',
+                marker=dict(symbol='cross', size=14, color='#00aaff', line=dict(width=2, color='#00aaff')),
+                name='Disk Center', showlegend=True))
+        if show_grid:
+            for frac in [0.25, 0.5, 0.75]:
+                for f2 in [frac, 1-frac]:
+                    fig_img.add_shape(type='line', x0=f2*display_size, x1=f2*display_size,
+                                      y0=0, y1=display_size, line=dict(color='rgba(255,255,255,0.10)', width=0.5))
+                    fig_img.add_shape(type='line', x0=0, x1=display_size,
+                                      y0=f2*display_size, y1=f2*display_size, line=dict(color='rgba(255,255,255,0.10)', width=0.5))
 
-            fig_img.update_layout(
-                title=dict(text=f"FITS Image | Disk R={r_d}px | {ps:.3f}\"/px",
-                           font=dict(color='#c05000', family='Space Mono', size=12)),
-                height=500, paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor='rgba(240,242,248,0.5)',
-                xaxis=dict(showgrid=False, zeroline=False, color='#333', title='Pixel X'),
-                yaxis=dict(showgrid=False, zeroline=False, color='#333', title='Pixel Y', scaleanchor='x'),
-                legend=dict(font=dict(color='#333'), bgcolor='rgba(255,255,255,0.7)'),
-            )
-            st.plotly_chart(fig_img, width='stretch')
+        fig_img.update_layout(
+            title=dict(text=f"FITS Image | Disk R={r_d}px | {ps:.3f}\"/px",
+                       font=dict(color='#ff8c30', family='Space Mono', size=12)),
+            height=600, paper_bgcolor='rgba(0,0,0,0)', plot_bgcolor='rgba(10,10,20,0.8)',
+            xaxis=dict(showgrid=False, zeroline=False, color='#c0c0e0', title='Pixel X'),
+            yaxis=dict(showgrid=False, zeroline=False, color='#c0c0e0', title='Pixel Y', scaleanchor='x'),
+            legend=dict(font=dict(color='#c0c0e0'), bgcolor='rgba(10,10,30,0.7)'),
+            margin=dict(l=10, r=10, t=40, b=10),
+        )
+        st.plotly_chart(fig_img, use_container_width=True, key="plotly_fig_img")
+
+        # ── Apply limb darkening correction — centred below image ──
+        ld_col1, ld_col2, ld_col3 = st.columns([1, 2, 1])
+        with ld_col2:
+            st.checkbox("Apply limb darkening correction", value=False, key="ld_chk")
 
         # Three colormaps side by side
         st.markdown("**Multi-colormap comparison**")
@@ -660,11 +649,11 @@ with tab_image:
         cols = st.columns(3)
         for col, cm in zip(cols, cms):
             with col:
-                fig_cm, ax_cm = plt.subplots(figsize=(4, 4), facecolor='#f5f6fa')
+                fig_cm, ax_cm = plt.subplots(figsize=(4, 4), facecolor='#0a0a14')
                 ax_cm.imshow(img_disp, cmap=cm, origin='lower')
-                ax_cm.set_title(cm.capitalize(), color='#1a1a2e', fontsize=10, fontfamily='monospace')
+                ax_cm.set_title(cm.capitalize(), color='#e0e0f0', fontsize=10, fontfamily='monospace')
                 ax_cm.axis('off')
-                st.pyplot(fig_cm, width='stretch')
+                st.pyplot(fig_cm, use_container_width=True)
                 plt.close(fig_cm)
 
 
@@ -695,7 +684,7 @@ with tab_ar:
                 xaxis=dict(showgrid=False, zeroline=False, color='#333'),
                 yaxis=dict(showgrid=False, zeroline=False, color='#333', scaleanchor='x'),
             )
-            st.plotly_chart(fig_orig, width='stretch')
+            st.plotly_chart(fig_orig, width='stretch', key="plotly_fig_orig")
 
         with col_det:
             st.markdown(f"**{len(bboxes)} Active Regions Detected**")
@@ -720,7 +709,7 @@ with tab_ar:
                 xaxis=dict(showgrid=False, zeroline=False, color='#333'),
                 yaxis=dict(showgrid=False, zeroline=False, color='#333', scaleanchor='x'),
             )
-            st.plotly_chart(fig_ar, width='stretch')
+            st.plotly_chart(fig_ar, width='stretch', key="plotly_fig_ar")
 
         # Full-width table and histogram below
         if bboxes:
@@ -745,7 +734,7 @@ with tab_ar:
                 xaxis=dict(gridcolor='#d8ddf0'), yaxis=dict(gridcolor='#d8ddf0'),
             )
             fig_hist.update_traces(marker_color='#e07020', marker_line_color='#c05000', marker_line_width=1)
-            st.plotly_chart(fig_hist, width='stretch')
+            st.plotly_chart(fig_hist, width='stretch', key="plotly_fig_hist")
 
 
 # ─────────────────────────────────────────────────────
@@ -919,7 +908,7 @@ with tab_velc:
                     xaxis=dict(showgrid=False, zeroline=False, color='white'),
                     yaxis=dict(showgrid=False, zeroline=False, color='white', scaleanchor='x'),
                 )
-                st.plotly_chart(fig_vc_s, width='stretch')
+                st.plotly_chart(fig_vc_s, width='stretch', key="plotly_fig_vc_s")
 
                 # Column brightness profile
                 col_brt = np.mean(img_vc, axis=0)
@@ -931,7 +920,7 @@ with tab_velc:
                                        font=dict(color='white', family='Space Mono'),
                                        xaxis=dict(gridcolor='#1a1a2a'), yaxis=dict(gridcolor='#1a1a2a'),
                                        xaxis2=dict(gridcolor='#1a1a2a'), yaxis2=dict(gridcolor='#1a1a2a'))
-                st.plotly_chart(fig_brt, width='stretch')
+                st.plotly_chart(fig_brt, width='stretch', key="plotly_fig_brt")
 
 
 # ─────────────────────────────────────────────────────
@@ -949,7 +938,7 @@ with tab_flow:
         winsize   = st.slider("Window size", 5, 31, 15)
         of_levels = st.slider("Pyramid levels", 1, 5, 3)
         quiver_step = st.slider("Quiver density (px)", 10, 60, 25, help="Sample every N pixels for arrow display")
-        run_of = st.button("💨 Compute Optical Flow")
+        run_of = st.button("Compute Optical Flow")
 
     with col_of2:
         if f1_up and f2_up and (run_of or True):
@@ -1008,7 +997,7 @@ with tab_flow:
                     xaxis=dict(showgrid=False, zeroline=False, color='white', range=[0, sz_of]),
                     yaxis=dict(showgrid=False, zeroline=False, color='white', range=[0, sz_of], scaleanchor='x'),
                 )
-                st.plotly_chart(fig_qv, width='stretch')
+                st.plotly_chart(fig_qv, width='stretch', key="plotly_fig_qv")
 
                 c1f, c2f, c3f = st.columns(3)
                 c1f.metric("Mean Flow Speed", f"{mag_of.mean():.2f} px/frame")
